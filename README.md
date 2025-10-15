@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Arin DeLoatch
+# 👋 Hi, I'm Arin
 
 I'm a data scientist–software engineer hybrid who loves building practical, intelligent systems that make data and code work *together*.  
 
