@@ -5,20 +5,18 @@ I'm a data scientist–software engineer hybrid who loves building practical, in
 ---
 
 ### 🚀 What I'm Working On
-- 🧠 Supporting **RHEL Lightspeed**, Red Hat’s AI-assisted development experience  
-- 🧩 Developing **Project Cerberus**, a data quality gate focused on reliable data pipelines  
+- ⚡ Supporting **RHEL Lightspeed**
+- 🐶 Developing **Project Cerberus**, a data quality gate focused on reliable data pipelines  
 
 ---
 
 ### 🧰 Tech Stack
-- **Languages:** Python 🐍 | Rust 🦀 (currently tinkering)
-- **Tools:** Pandas, FastAPI, NumPy, Docker, GitHub Actions  
-- **Interests:** AI-assisted dev tools • Data quality systems • Scalable automation  
+- **Languages:** Python 🐍 | Rust 🦀 (currently tinkering) and a bunch of other stuff.
 
 ---
 
 ### 🌱 What I’m Learning
-- ⚙️ Linux system administration and automation  
+- ⚙️ Linux system administration
 - 📊 LLM benchmarking and RAG evaluation  
 - 🦀 Deepening Rust expertise
 
