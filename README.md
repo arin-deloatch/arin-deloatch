@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Arin
+# 👋 Hey, I'm Arin
 
 I'm a data scientist–software engineer hybrid who loves building practical, intelligent systems that make data and code work *together*.  
 
@@ -6,19 +6,15 @@ I'm a data scientist–software engineer hybrid who loves building practical, in
 
 ### 🚀 What I'm Working On
 - ⚡ Supporting **RHEL Lightspeed**
-- 🐶 Developing **Project Cerberus**, a data quality gate focused on reliable data pipelines  
+- 🐶 Developing **Project Cerberus**, a data quality gate focused on reliable data pipelines
+- 🧠 Evaluating **LLMs**
 
 ---
 
-### 🧰 Tech Stack
-- **Languages:** Python 🐍 | Rust 🦀 (currently tinkering) and a bunch of other stuff.
-
----
-
-### 🌱 What I’m Learning
-- ⚙️ Linux system administration
-- 📊 LLM benchmarking and RAG evaluation  
-- 🦀 Deepening Rust expertise
+### 🌱 Interests
+- 🐧 Linux 
+- 🤖 Artificial Intelligence
+- 🦀 Learning Rust
 
 ---
 
