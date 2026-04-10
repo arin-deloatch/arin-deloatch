@@ -1,24 +1,5 @@
-# 👋 Hey, I'm Arin
+<h4 align="center"><samp> Arin Sr. </samp></h4>
+<h4 align="center"><samp> AI Engineering @ Red Hat </samp></h4>
+<h4 align="center"><samp> Invincible enjoyer </samp></h4>
+<h4 align="center"><samp> Welcome! </samp></h4>
 
-I like building and breaking stuff 😸. 
-
----
-
-### 🚀 What I'm Working On
-- ⚡ Supporting **RHEL Lightspeed**
-- 🧠 Evaluating **LLMs**
-
----
-
-### 🌱 Interests
-- 🐧 Linux 
-- 🤖 AI
-
----
-
-### 💬 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arin-deloatch)
-
----
-
-🧠 *Always learning, always building.*
